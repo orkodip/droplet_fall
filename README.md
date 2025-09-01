@@ -3,7 +3,11 @@ This repository contain the codes (written in C++) for computation of the free f
 
 The simulation results are qualitatively presented as an animation video:
 
-PRESENT LINK
+https://youtu.be/SKjq41zHq3k
+
+This computational technique is published in the journal Computer Physics Communications:
+
+Mookherjee, O., Pramanik, S. and Sharma, A., 2025. A novel THINC scheme-based CLSVOF method for axisymmetric two-phase flows. Computer Physics Communications, p.109673.
 
 # Software requirements
 This solver needs:
